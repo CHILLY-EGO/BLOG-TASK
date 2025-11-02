@@ -1,0 +1,88 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: "Lato", sans-serif;
+    background-color: var(--bgc);
+}
+:root{
+    --dark:#2b2d42;
+    --bgc:#edfefa;
+}
+.container{
+    width: 90%;
+    margin: auto;
+}
+
+.title{
+    color: var(--dark);
+    font-size: 50px;
+    font-weight: bolder;
+    margin: 40px;
+    text-align: center;
+}
+.blog-post-cont{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 25px;
+}
+.card{
+    height: 60vh;
+    background-color: #fff;
+    border-radius: 15px;
+    overflow: hidden;
+    text-decoration: none;
+    color: var(--dark);
+    padding: 10px;
+    transition: 0.5s;
+    flex: 1 1 30%;
+}
+.card:hover{
+    transform: scale(1.1);
+    box-shadow: 0 10px 20px rgba(0 , 0, 0, 0.3);
+}
+
+.card img{
+    height: 50%;
+    width: 100%;
+    border-radius: 15px;
+    margin-bottom: 10px;
+    object-fit: cover;
+}
+.card small{
+    background-color: var(--dark);
+    color: white;
+    border-radius: 10px;
+    padding: 3px 5px;
+    margin-bottom: 15px;
+}
+.card h3{
+    margin: 15px 0;
+}
+.card p{
+    margin: 15px 0;
+}
+.card .more{
+    display: flex;
+    justify-content: space-between;
+}
+.more{
+    color: cornflowerblue;
+}
+/* responsive */
+@media (min-width:601px) and (max-width:900px){
+    .card{
+        flex: 1 1 45%;
+    }
+}
+@media screen and (max-width:600px){
+    .title{
+        font-size: 35px;
+    }
+    .card{
+        flex: 1 1 100%;
+    }
+}
